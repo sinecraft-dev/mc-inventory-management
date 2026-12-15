@@ -17,5 +17,6 @@
   "inventorymanagement.showTransfer.label": "Show transfer buttons",
   "inventorymanagement.showStack.label": "Show autostack buttons",
   "inventorymanagement.defaultPosition.label": "Default button position",
-  "inventorymanagement.perScreenConfigs.label": "Per screen configuration"
+  "inventorymanagement.perScreenConfigs.label": "Per screen configuration",
+  "modmenu.descriptionTranslation.inventorymanagement": "Sort and transfer items with the click of a button."
 }
