@@ -16,5 +16,6 @@
   "inventorymanagement.show_transfer.label": "Show transfer buttons",
   "inventorymanagement.show_stack.label": "Show autostack buttons",
   "inventorymanagement.gui_theme.label": "GUI theme",
-  "inventorymanagement.default_position.label": "Default button position"
+  "inventorymanagement.default_position.label": "Default button position",
+  "modmenu.descriptionTranslation.inventorymanagement": "Sort and transfer items with the click of a button."
 }
