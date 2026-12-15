@@ -101,5 +101,6 @@
   "inventorymanagement.durability.durabilityAutoReplace.tooltip": "When a held or worn item breaks, swap in a matching replacement from your inventory. Requires the mod on the server in multiplayer.",
   "inventorymanagement.durability.durabilityAutoReplaceSimilar.label": "Auto-replace with similar items",
   "inventorymanagement.durability.durabilityAutoReplaceSimilar.tooltip": "Relax auto-replace matching from strict (same item and enchantments) to similar (same category, ignoring material and enchantments).",
-  "inventorymanagement.durability.alert": "%s durability low! %s of %s remaining"
+  "inventorymanagement.durability.alert": "%s durability low! %s of %s remaining",
+  "modmenu.descriptionTranslation.inventorymanagement": "Sort and transfer items with the click of a button."
 }
